@@ -150,7 +150,7 @@
   <ul class="navbar-nav">
     <li><a href="#features">Features</a></li>
     <li><a href="#compliance">Compliance</a></li>
-    <li><a href="#portal" class="btn-signin">Sign In →</a></li>
+    <li><a href="javascript:openPortal()" class="btn-signin">Sign In →</a></li>
   </ul>
 </nav>
 
@@ -160,8 +160,8 @@
     <h1>🏦 Citadel National Bank</h1>
     <p>Your trusted partner in secure digital banking. Experience next-generation security protocols protecting every transaction, every login, every rupee.</p>
     <div class="hero-actions">
-      <a href="#portal" class="btn btn-primary">Sign In to Your Account</a>
-      <a href="#portal" class="btn btn-outline">Open New Account</a>
+      <a href="javascript:openPortal()" class="btn btn-primary">Sign In to Your Account</a>
+      <a href="javascript:openPortal()" class="btn btn-outline">Open New Account</a>
     </div>
 
     <div class="hero-features">
@@ -238,7 +238,7 @@
 </div>
 
 <!-- FOOTER -->
-<footer class="bank-footer" id="portal">
+<footer class="bank-footer" id="contact">
   <div class="footer-inner">
     <div class="footer-grid">
       <div class="footer-col">
@@ -291,4 +291,13 @@
 </footer>
 
 </body>
+<script>
+  // → Change this to your EC2 URL when deployed:
+  // e.g. 'http://ec2-xx-xx-xx-xx.compute.amazonaws.com:5000'
+  var PORTAL_URL = 'http://127.0.0.1:5000';
+
+  function openPortal() {
+    window.open(PORTAL_URL, '_blank');
+  }
+</script>
 </html>
